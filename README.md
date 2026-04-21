@@ -2,8 +2,6 @@
 
 A full-featured **Student Management System** built with **Spring Boot 3** and **Java**, designed to manage student information, academic records, classes, and grades efficiently.
 
-![Project Banner](https://via.placeholder.com/800x400?text=Student+Management+System)  
-*(Thêm ảnh screenshot dashboard sau khi có)*
 
 ## ✨ Features
 
